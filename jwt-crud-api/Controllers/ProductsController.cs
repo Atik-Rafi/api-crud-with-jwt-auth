@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore;
 namespace jwt_crud_api.Controllers
 {
     [ApiController, Route("api/[controller]")]
-    [Authorize]
+   
     public class ProductsController: ControllerBase
     {
         private ApplicationDbContext _context;
